@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Terços e Criações de Geovana Luiza ST</title>
+
+  <!-- Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- MENU LATERAL -->
+  <nav class="menu-lateral" aria-label="Menu">
+    <ul>
+      <li><a href="#" onclick="mostrarSecao('inicio')"><i class="fas fa-home"></i><span>Início</span></a></li>
+      <li><a href="#" onclick="mostrarSecao('tercos')"><i class="fas fa-cross"></i><span>Terços</span></a></li>
+      <li><a href="#" onclick="mostrarSecao('destaques')"><i class="fas fa-star"></i><span>Destaques</span></a></li>
+      <li><a href="#" onclick="mostrarSecao('depoimentos')"><i class="fas fa-comment-dots"></i><span>Depoimentos</span></a></li>
+      <li><a href="https://wa.me/556193511006" target="_blank"><i class="fab fa-whatsapp"></i><span>Contato</span></a></li>
+    </ul>
+  </nav>
+
+  <!-- TOPO -->
+  <header class="topo">
+    <div class="titulo-topo">
+      <a href="#" onclick="mostrarSecao('inicio')" class="logo-link">
+        <img src="c:\Users\danie\Downloads\logo G.png" alt="GeoTerços Logo" class="logo-img">
+      </a>
+      <span class="titulo-text">Terços e Criações de <strong>Geovana Luiza ST</strong></span>
+    </div>
+
+    <div class="icones-topo">
+      <div class="busca-wrap">
+        <input id="buscar" type="search" placeholder="Buscar terços..." aria-label="Buscar produtos">
+      </div>
+
+      <div class="carrinho-icone" onclick="toggleCarrinho()" role="button" aria-label="Abrir carrinho">
+        <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+        <span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+  </section>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-texto">
+        <h1>Terços e Criações de <span>Geovana Luiza ST</span></h1>
+        <p>Peças feitas com fé, carinho e atenção aos detalhes. Cada criação é um símbolo de devoção e amor.
+          O Terço é uma das mais belas formas de oração da Igreja Católica, utilizada para meditar sobre os mistérios da vida de Jesus Cristo e da Virgem Maria.
+          Formado por cinco dezenas de Ave-Marias, intercaladas por Pai-Nossos e encerradas com o Glória ao Pai, o Terço é um verdadeiro caminho de fé e contemplação. 
+          Mais do que uma simples repetição de orações, ele é um momento de encontro com Deus, de paz interior e de fortalecimento espiritual.
+          Ao rezá-lo, o fiel se aproxima do amor divino, encontra proteção nas dificuldades, renova a esperança, e se entrega com confiança à intercessão materna de Maria. 
+          Rezar o Terço é, portanto, um ato de amor, fé e devoção, que aproxima o coração humano do coração de Deus.
+        </p>
+        <button onclick="mostrarSecao('tercos')" class="btn-hero">Ver Terços</button>
+      </div>
+    </section>
+
+    <!-- GALERIA DAS CRIAÇÕES -->
+<section class="galeria-tercos">
+  <h2>Minhas Criações</h2>
+  <p class="galeria-legenda">Cada detalhe feito com fé, amor e dedicação.</p>
+  <div class="galeria-imagem">
+    <img src="c:\Users\danie\Downloads\site1\img\Terço 1.jpg" alt="Criações de Terços de Geovana Luiza ST">
+    <img src="c:\Users\danie\Downloads\site1\img\Terço 2.jpg" alt="Criações de Terços de Geovana Luiza ST">
+    <img src="c:\Users\danie\Downloads\site1\img\Terço 3.jpg" alt="Criações de Terços de Geovana Luiza ST">
+    <img src="c:\Users\danie\Downloads\site1\img\Terço 4.jpg" alt="Criações de Terços de Geovana Luiza ST">
+    
+  </div>
+</section>
+
+
+
+    <!-- SOBRE -->
+    <section id="inicio" class="secao ativa">
+      <h2>Sobre Nós</h2>
+      <p> A GeoTerços nasceu de um momento muito especial: o preparo para o nosso casamento.</p>
+      <p> Ao buscarmos algo que representasse fé, amor e união, encontramos no terço não apenas um símbolo religioso, mas um gesto de devoção e carinho que queríamos compartilhar com todos.
+      O que começou como uma ideia simples — criar terços para abençoar nosso matrimônio — se transformou em um propósito. Cada terço feito ou escolhido carrega um pouco dessa história: o desejo de espalhar fé, paz e amor em cada detalhe.
+      Hoje, continuamos com o mesmo sentimento que deu origem a tudo: tocar corações através da fé.
+      Mais do que vender terços, queremos entregar algo que simbolize esperança, gratidão e a presença de Deus em cada momento da vida.</p>
+    </section>
+
+    <!-- TERÇOS -->
+    <section id="tercos" class="secao">
+      <h2>🕊️ Terços Disponíveis</h2>
+
+      <div class="filtros">
+        <label for="filtro-cor">Filtrar por cor:</label>
+        <select id="filtro-cor">
+          <option value="">Todas</option>
+          <option value="azul">Azul</option>
+          <option value="branco">Branco</option>
+          <option value="vermelho">Vermelho</option>
+          <option value="preto">Preto</option>
+          <option value="preto">Madeira</option>
+          <option value="preto">Rosa</option>
+        </select>
+      </div>
+
+      <div class="produtos" id="grade-produtos">
+        <div class="card" data-cor="azul">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.12 (3).jpeg" alt="Bolinha Azul" />
+          <h3>Bolinha Azul</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+
+        <div class="card" data-cor="branco">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.12 (2).jpeg" alt="Bolinha Branca com Rosa Dourado" />
+          <h3>Bolinha Branca com Rosa Dourado</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+
+        <div class="card" data-cor="verde">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.12 (1).jpeg" alt="Bolinha Verde Claro" />
+          <h3>Bolinha Verde Claro</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="branco">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.12.jpeg" alt="Bolinha Branca com Rosa Dourado" />
+          <h3>Bolinha Branca com Rosa Dourado</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="branco">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.13 (2).jpeg" alt="Bolinha Branca com Rosa Dourado" />
+          <h3>Bolinha Branca com Rosa Dourado</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="branco">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.13 (1).jpeg" alt="Bolinha Branca com Rosa Dourado" />
+          <h3>Bolinha Branca com Rosa Dourado</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="branco">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.13.jpeg" alt="Bolinha Branca com Rosa Dourado" />
+          <h3>Bolinha Branca com Rosa Dourado</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="branco">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.14 (4).jpeg" alt="Bolinha Branca com Rosa Dourado" />
+          <h3>Bolinha Branca com Rosa Dourado</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="branco">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.14 (3).jpeg" alt="Bolinha Branca com Rosa Dourado" />
+          <h3>Bolinha Branca com Rosa Dourado</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="branco">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.14 (2).jpeg" alt="Bolinha Branca com Rosa Dourado" />
+          <h3>Bolinha Branca com Rosa Dourado</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="branco">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.14 (1).jpeg" alt="Bolinha Branca com Rosa Dourado" />
+          <h3>Bolinha Branca com Rosa Dourado</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="branco">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.14.jpeg" alt="Bolinha Branca com Rosa Dourado" />
+          <h3>Bolinha Branca com Rosa Dourado</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTAQUES -->
+    <section id="destaques" class="secao">
+      <h2>Destaques</h2>
+      <div class="produtos">
+        <div class="card" data-cor="preto">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.12.jpeg" alt="Terço Preto" />
+          <h3>Terço Preto</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="preto">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.51.15.jpeg" alt="Terço Preto" />
+          <h3>Terço Preto</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+        <div class="card" data-cor="preto">
+          <img src="c:\Users\danie\Downloads\site1\img\WhatsApp Image 2025-10-16 at 22.59.52.jpeg" alt="Terço Preto" />
+          <h3>Terço Preto</h3>
+          <p class="price">R$ 25.00</p>
+          <button class="add-to-btn">Comprar</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="secao">
+      <h2>Depoimentos</h2>
+      <div class="depoimentos">
+        <blockquote class="depo">"Lindos terços, feitos com muito amor!" <cite>— Maria Clara</cite></blockquote>
+        <blockquote class="depo">"O terço já é lindo, mas a embalagem deixou tudo ainda mais especial" <cite>— João Pedro</cite></blockquote>
+        <blockquote class="depo">"Cada detalhe do terço é perfeito! Desde que comecei a rezar com ele, sinto uma conexão ainda mais forte com Nossa Senhora. Recomendo de coração.." <cite>— Ana Beatriz</cite></blockquote>
+        <blockquote class="depo">"Comprei para presentear minha avó e ela simplesmente amou!." <cite>— Lucas Martins</cite></blockquote>
+        <blockquote class="depo">"Terços lindos e cheios de fé! Amei o meu." <cite>— Fernanda Lopes</cite></blockquote>
+        <blockquote class="depo">"Excelente qualidade e atendimento impecável" <cite>— Rafael Santos</cite></blockquote>
+
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao">
+      <h2>Contato</h2>
+      <p>Fale direto conosco pelo WhatsApp:</p>
+      <a href="https://wa.me/556193511006" target="_blank" class="btn-contato"><i class="fab fa-whatsapp"></i> (61) 9351-1006</a><br>
+      <a href="https://wa.me/556191368154" target="_blank" class="btn-contato"><i class="fab fa-whatsapp"></i> (61) 9136-8154</a>
+    </section>
+  </main>
+
+  <!-- CARRINHO -->
+  <aside class="carrinho-detalhes" id="carrinho-detalhes" aria-live="polite">
+    <div class="carrinho-topo">
+      <button id="voltar-carrinho" aria-label="Fechar carrinho"><i class="fas fa-arrow-left"></i></button>
+      <h3>🛍️ Seu Carrinho</h3>
+    </div>
+    <ul id="lista-carrinho" aria-label="Itens do carrinho"></ul>
+    <p class="total-text">Total: R$ <span id="total">0,00</span></p>
+    <button id="limpar-carrinho">Limpar Carrinho</button>
+    <button id="finalizar-whatsapp">Finalizar no WhatsApp</button>
+  </aside>
+
+  <!-- WHATSAPP FIXO -->
+  <a class="whatsapp" href="https://wa.me/556193511006" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
